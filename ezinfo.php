@@ -14,6 +14,7 @@ class bcezextensionskeletonInfo
         return array(
             'Name' => "<a href='https://github.com/brookinsconsulting/bcezextensionskeleton'>BC eZ Extension Skeleton</a>",
             'Version' => "0.1.0",
+            'Official status' => "Community Project",
             'Copyright' => "Copyright (C) 1999 - 2019 <a href='http://brookinsconsulting.com'>Brookins Consulting</a>",
             'Author' => "Brookins Consulting",
             'License' => "GNU General Public License"
